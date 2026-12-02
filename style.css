@@ -217,3 +217,33 @@ footer {
     }
 
 }
+
+.profile-card {
+    text-align: center;
+    background: #151f33;
+    padding: 20px;
+    border-radius: 18px;
+    border: 1px solid #34415a;
+    max-width: 350px;
+    margin: 30px auto;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+.profile-card img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: center 30%;
+    border-radius: 12px;
+}
+
+.profile-card h3 {
+    color: #65e6c4;
+    margin-top: 15px;
+    font-size: 23px;
+}
+
+.profile-card p {
+    color: #cbd5e1;
+    margin-top: 5px;
+}
